@@ -137,21 +137,19 @@ export const SIZES: Size[] = [
   },
 ];
 
-export const OUTLETS = [
+export const OUTLETS: { title: string; body: string; cta?: string }[] = [
   {
-    label: 'Schools',
     title: 'Primary-school tuckshops',
     body: 'Most of our cups go to school tuckshops. Look out for 120g Myela cups at participating primary schools.',
   },
   {
-    label: 'Events',
     title: 'School events and coffee trucks',
     body: 'Find Myela at selected school events, through participating coffee trucks.',
   },
   {
-    label: 'Small orders',
     title: 'Collect in Randpark Ridge',
     body: 'Just want a few cups? Order on WhatsApp and collect from Kate Geddes Aesthetics in Randpark Ridge.',
+    cta: 'Order a few cups on WhatsApp',
   },
 ];
 

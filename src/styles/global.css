@@ -237,7 +237,6 @@ body { margin: 0; font-family: var(--font-body); color: var(--ink); background: 
   display: inline-flex; align-items: center; padding: 7px var(--space-3); border-radius: var(--radius-pill);
   background: var(--blush); color: var(--ink); font: 800 0.75rem/1 var(--font-body); letter-spacing: 0.08em; text-transform: uppercase;
 }
-.me-tag--mint { background: var(--mint); }
 .me-tag--tbc { color: var(--berry); border: 1.5px dashed var(--berry); }
 .me-flavour-empty { display: flex; flex-direction: column; align-items: center; gap: var(--space-6); padding: var(--space-12) var(--space-6); text-align: center; background: var(--blush); border-radius: var(--radius-lg); }
 .me-flavour-empty p { max-width: 40ch; margin: 0; font: 400 1.125rem/1.6 var(--font-body); }
@@ -257,13 +256,21 @@ body { margin: 0; font-family: var(--font-body); color: var(--ink); background: 
 .me-size__body p { margin: 0 0 var(--space-4); max-width: 42ch; font: 400 1rem/1.6 var(--font-body); }
 .me-size__body .me-tag { background: var(--white); }
 
-/* ===== OutletCard ===== */
-.me-outlet {
-  box-sizing: border-box; display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3);
-  padding: var(--space-8); background: var(--white); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); color: var(--ink);
-}
-.me-outlet__title { margin: 0; font: 600 1.5rem/1.2 var(--font-display); }
-.me-outlet p { margin: 0; font: 400 1rem/1.6 var(--font-body); }
+/* ===== Browser details in the Myela palette ===== */
+::selection { background: var(--pink); color: var(--white); }
+html { accent-color: var(--berry); caret-color: var(--berry); scrollbar-color: var(--lavender) var(--blush); }
+
+/* ===== Where to find ===== */
+.me-where { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-12); align-items: center; color: var(--ink); }
+.me-where p { margin: 0; max-width: 46ch; font: 400 1.0625rem/1.6 var(--font-body); }
+.me-where__main { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-4); padding: var(--space-12); background: var(--white); border-radius: var(--radius-xl); box-shadow: var(--shadow-card); }
+.me-where__title { margin: 0; font: 600 clamp(1.75rem, 2.6vw, 2.25rem)/1.15 var(--font-display); }
+.me-where__side { display: flex; flex-direction: column; }
+.me-where__item { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-2); padding: var(--space-6) 0; }
+.me-where__item + .me-where__item { border-top: 2px dashed rgba(53, 33, 71, 0.25); }
+.me-where__subtitle { margin: 0; font: 600 1.375rem/1.2 var(--font-display); }
+.me-where .me-link { margin-top: var(--space-1); }
+
 .me-link { color: var(--berry); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; border-radius: 4px; }
 
 /* ===== StockistPanel ===== */
@@ -372,7 +379,8 @@ body { margin: 0; font-family: var(--font-body); color: var(--ink); background: 
   .me-flavour__ask { font-size: 0.875rem; }
 
   .me-size__figure { font-size: 2.75rem; }
-  .me-outlet { padding: var(--space-6); }
+  .me-where { grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }
+  .me-where__main { padding: var(--space-8) var(--space-6); }
 
   .me-stockist { padding: var(--space-12) var(--space-6); border-radius: var(--radius-lg); }
   .me-stockist .me-btn, .me-stockist .me-wa-placeholder { width: 100%; }

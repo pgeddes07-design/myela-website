@@ -31,8 +31,7 @@ const { calm = false } = Astro.props;
       <Doodle shape="sparkle" tone="pink" size={28} class="me-story__spark me-story__spark--b me-twinkle" />
     </div>
 
-    <div class="me-story__copy" data-reveal>
-      <p class="me-eyebrow">Our story</p>
+    <div class="me-story__copy">
       <h2 class="me-h2" id="story-title">{STORY.heading}</h2>
       <Doodle shape="swoosh" tone="pink" size={220} class="me-story__swoosh" draw />
       {STORY.paragraphs.map((p) => <p class="me-story__p">{p}</p>)}
